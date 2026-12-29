@@ -1,0 +1,1215 @@
+{
+"type": "atlas-world-data",
+"version": 1,
+"updatedAt": "2026-12-29T13:10:00.000Z",
+"geoLabels": \[
+{ "id": "lbl-moonshae", "tier": 1, "style": "land", "x": 18.8, "y": 18.2, "html": "WYSPY
+
+MOONSHAE" },
+{ "id": "lbl-swordsea", "tier": 1, "style": "sea", "x": 38.8, "y": 23.0, "html": "MORZE MIECZY" },
+{ "id": "lbl-amn", "tier": 1, "style": "land", "x": 68.5, "y": 27.2, "html": "AMN" },
+{ "id": "lbl-nelanther", "tier": 1, "style": "land", "x": 30.8, "y": 46.8, "html": "WYSPY
+
+NELANTHER" },
+{ "id": "lbl-tethyr", "tier": 1, "style": "land", "x": 73.5, "y": 55.2, "html": "TETHYR" },
+{ "id": "lbl-lantan", "tier": 1, "style": "land", "x": 19.2, "y": 67.2, "html": "LANTAN" },
+{ "id": "lbl-calimshan", "tier": 1, "style": "land", "x": 74.2, "y": 75.5, "html": "CALIMSHAN" },
+{ "id": "lbl-trackless", "tier": 1, "style": "sea", "x": 8.8, "y": 71.5, "html": "MORZE
+
+BEZ ŚLADU" },
+{ "id": "lbl-shiningsea", "tier": 1, "style": "sea", "x": 54.5, "y": 86.2, "html": "LŚNIĄCE MORZE" },
+{ "id": "lbl-chult", "tier": 1, "style": "land", "x": 33.8, "y": 92.2, "html": "CHULT" },
+{ "id": "lbl-velen", "tier": 2, "style": "land", "x": 45.6, "y": 42.8, "html": "Półwysep Velen" },
+{ "id": "lbl-goldthroat", "tier": 2, "style": "sea", "x": 24.6, "y": 36.2, "rot": -32, "html": "Złote Gardło" },
+{ "id": "lbl-asavir", "tier": 2, "style": "sea", "x": 38.8, "y": 43.2, "rot": -42, "html": "Kanał Asavira" },
+{ "id": "lbl-race", "tier": 2, "style": "sea", "x": 42.2, "y": 48.6, "rot": -20, "html": "Wyścig" },
+{ "id": "lbl-cloudpeaks", "tier": 2, "style": "mountain", "x": 62.2, "y": 20.2, "html": "Szczyty Chmur" },
+{ "id": "lbl-wealdath", "tier": 2, "style": "forest", "x": 71.5, "y": 46.5, "html": "Wealdath" },
+{ "id": "lbl-calimdes", "tier": 2, "style": "desert", "x": 59.4, "y": 73.8, "html": "Pustynia Calim" },
+{ "id": "lbl-marching", "tier": 2, "style": "mountain", "x": 75.8, "y": 68.4, "html": "Maszerujące Góry" },
+{ "id": "lbl-chultjung", "tier": 2, "style": "forest", "x": 33.5, "y": 88.0, "html": "Dżungle Chultu" },
+{ "id": "lbl-cloakwood", "tier": 3, "style": "forest", "x": 50.2, "y": 12.2, "html": "Las Płaszczy" },
+{ "id": "lbl-sharpteeth", "tier": 3, "style": "forest", "x": 61.5, "y": 11.4, "html": "Las Ostrych Kłów" },
+{ "id": "lbl-smallteeth", "tier": 3, "style": "mountain", "x": 61.2, "y": 34.4, "html": "Małe Kły" },
+{ "id": "lbl-firedrake", "tier": 3, "style": "sea", "x": 52.8, "y": 46.8, "rot": -6, "html": "Zatoka
+
+Ognistego Smoka" },
+{ "id": "lbl-starspire", "tier": 3, "style": "mountain", "x": 56.5, "y": 51.6, "html": "Góry Gwiezdnej Iglicy" },
+{ "id": "lbl-forestmir", "tier": 3, "style": "forest", "x": 80.5, "y": 63.0, "html": "Las Mir" },
+{ "id": "lbl-mistcliffs", "tier": 3, "style": "mountain", "x": 24.8, "y": 87.8, "html": "Mgliste Klify" }
+\],
+"locations": \[
+{
+"id": "wrota-baldura",
+"name": "Wrota Baldura",
+"category": "stolice",
+"x": 49.5,
+"y": 3.5,
+"region": "Wybrzeże Mieczy",
+"faction": "Rada Czterech / Płomienna Pięść / Gildia",
+"desc": "Potężna metropolia kupiecka u ujścia rzeki Chionthar i główny rywal handlowy Amnu. Oficjalnie miasto tępi piratów, lecz w Dolnym Mieście rządzi syndykat Gildii (Dziewięciopalcej Keene), który po cichu upłynnia łupy zrabowane statkom z południa. Tutejsza Płomienna Pięść utrzymuje odległą kolonię w Forcie Beluarian na Chulcie.",
+"features": \[
+"Gildia (Dziewięciopalca Keene) kontroluje doki Dolnego Miasta i czarny rynek łupów z Amnu",
+"Płomienna Pięść stanowi straż i marynarkę miasta oraz garnizon Fortu Beluarian (konflikt z Admirałami Antykolonialnymi)",
+"Główny port wypadowy dla ekspedycji na południe i arena wojny szpiegów o rozkłady Złotych Galeonów"
+\]
+},
+{
+"id": "zatoka-plaszczow",
+"name": "Zatoka Płaszczów",
+"category": "przeklete",
+"x": 46.8,
+"y": 10.6,
+"region": "Wybrzeże Mieczy (Las Płaszczy)",
+"faction": "Druidzi Cienia / Przemytnicy",
+"desc": "Ukryta, skalista przystań przemytników w miejscu, gdzie mroczny Las Płaszczy schodzi aż do samego morza. Zwykłe statki handlowe omijają to wybrzeże z powodu wywern, gigantycznych pająków i wrogich obcym Druidów Cienia.",
+"features": \[
+"Wymarzona kryjówka do przerzutu prochu dymnego z Lantanu i ukrycia się przed pościgiem floty Amnu",
+"Punkt przerzutowy dla zbiegłych magów z Athkatli ściganych przez Zakapturzonych Czarodziejów",
+"Śmiertelne zagrożenie ze strony Druidów Cienia, wywern i gigantycznych pająków w głębi lasu"
+\]
+},
+{
+"id": "candlekeep",
+"name": "Candlekeep",
+"category": "miasta",
+"isMajor": true,
+"x": 48.0,
+"y": 15.5,
+"region": "Wybrzeże Mieczy",
+"faction": "Zakon Mnichów (Avowed)",
+"desc": "Potężna twierdza-biblioteka na klifie nad Morzem Mieczy, mieszcząca największy zbiór wiedzy w Faerûnie. Bilet wstępu stanowi dar w postaci rzadkiej księgi, zwoju lub mapy, której biblioteka jeszcze nie posiada, a magia obronna cytadeli natychmiast pacyfikuje wszelką przemoc i kradzieże.",
+"features": \[
+"Starożytne mapy prądów morskich do Maztiki i bezbożnego Laerakond",
+"Jedyne zachowane zapiski o tajemniczych Morskich Wieżach na Wyspach Nelanther",
+"Wiedza o tym, jak zdjąć klątwę z Przeklętych Załóg lub pokonać Kraba-Galeon"
+\]
+},
+{
+"id": "athkatla",
+"name": "Athkatla",
+"category": "stolice",
+"x": 53.5,
+"y": 27.5,
+"region": "Amn",
+"faction": "Rada Pięciu / Zakapturzeni Czarodzieje / Złodzieje Cienia",
+"desc": "Miasto Monet i serce kupieckiego imperium Amnu. Do Dzielnicy Portowej — gęstej od szpiegów, łapówek i agentów Złodziei Cienia — spływają Złote Galeony z Maztiki oraz konwoje z drewnem ze Snowdown. Zakapturzeni Czarodzieje bezwzględnie ścigają nielegalną magię, zsyłając złapanych magów do więzienia Czarowięzy (Spellhold) na Brynnlaw.",
+"features": \[
+"Cel Północnego i Południowego Szlaku Złotych Galeonów z Maztiki",
+"Zakapturzeni Czarodzieje egzekwują zakaz magii — złapani trafiają do Czarowięzów (Spellhold) na Brynnlaw",
+"Złodzieje Cienia (Shadow Thieves) kontrolują przemyt, skrytobójców i wojnę wywiadów w dokach"
+\]
+},
+{
+"id": "snowdown",
+"name": "Caer Westphal (Snowdown)",
+"category": "miasta",
+"isMajor": false,
+"x": 28.0,
+"y": 29.5,
+"region": "Wyspy Moonshae",
+"faction": "Amn (Gubernator Lady Erliza Daressin)",
+"desc": "Ufortyfikowana kwatera główna amneńskiej okupacji na południu archipelagu. W dokach stoją ciężkie okręty wojenne, a na statki ładuje się wycinane masowo prastare drewno okrętowe oraz srebro.",
+"features": \[
+"Główny przystanek naprawczy dla Złotych Galeonów z Maztiki",
+"Wojna partyzancka lokalnych druidów przeciwko garnizonowi Amnu",
+"Cel misji sabotażowych i przemytu broni (np. z Lantanu)"
+\]
+},
+{
+"id": "caer-callidyrr",
+"name": "Caer Callidyrr (Alaron)",
+"category": "stolice",
+"x": 24.6,
+"y": 19.2,
+"region": "Wyspy Moonshae",
+"faction": "Wysokie Królestwo Moonshae (Król Derid Kendrick)",
+"desc": "Największe i najbardziej cywilizowane miasto archipelagu — potężny kamienny zamek nad zatoką i duży port handlowy rdzennych Ffolk. Zachód wyspy zajmuje dziki, pełen olbrzymów las Dernall.",
+"features": \[
+"Siedziba Wysokiego Króla Derida Kendricka",
+"Po cichu wydaje listy kaperskie na amneńskie konwoje z drewnem",
+"Świątynie Valkura, Waukeen i Torma oraz kult Matki Ziemi"
+\]
+},
+{
+"id": "karador",
+"name": "Karador (Gwynneth)",
+"category": "stolice",
+"x": 18.6,
+"y": 25.2,
+"region": "Wyspy Moonshae (Sarifal)",
+"faction": "Królestwo Sarifal (Wysoka Pani Ordalf)",
+"desc": "Zbudowane z kryształu i białego kamienia miasto elfów z Baśniowej Dziczy (LeShay i Eladrinów), spowite nienaturalną, gęstą mgłą.",
+"features": \[
+"Idealne miejsce do zgubienia pościgu floty Amnu lub Zakonu",
+"Ryzyko anomalii czasowych i baśniowych długów",
+"Ochrona świętych Księżycowych Studni (Moonwells)"
+\]
+},
+{
+"id": "mintarn",
+"name": "Mintarn",
+"category": "miasta",
+"isMajor": true,
+"x": 32.5,
+"y": 21.0,
+"region": "Morze Mieczy (Brama na Moonshae)",
+"faction": "Tyran Tarlo & Czerwony Smok Hoondarrh",
+"desc": "Niezależna wyspa-państwo na wschód od Moonshae i najlepszy północny port szarej strefy. Wyspa płaci gigantyczny trybut w złocie prastaremu czerwonemu smokowi Hoondarrhowi w zamian za ochronę przed wrogimi flotami.",
+"features": \[
+"Budowa doskonałych, szybkich okrętów i eksport najemników",
+"Nikt nie pyta o banderę, dopóki płacisz w złocie",
+"Idealne miejsce do rekrutacji abordażystów i napraw z dala od Amnu"
+\]
+},
+{
+"id": "rogarsheim",
+"name": "Rogarsheim (Norland)",
+"category": "miasta",
+"isMajor": true,
+"x": 14.6,
+"y": 12.5,
+"region": "Wyspy Moonshae",
+"faction": "Ludzie Północy (Jarlowie)",
+"desc": "Surowy, drewniany port wikingów pełen długich hal biesiadnych, kuźni oraz stoczni budujących szybkie drakkary.",
+"features": \[
+"Główna baza wypadowa łupieżców Ludzi Północy",
+"Możliwość wynajęcia berserkerów jako piechoty morskiej (po zdobyciu szacunku jarlów)",
+"Kult Tempusa, Auril i Talosa"
+\]
+},
+{
+"id": "caer-moray",
+"name": "Caer Moray (Moray)",
+"category": "wioski",
+"x": 13.4,
+"y": 20.2,
+"region": "Wyspy Moonshae",
+"faction": "Klan Czarnej Krwi / Dzika Przystań",
+"desc": "Błotnisty, surowy port na dzikiej wyspie opanowanej przez bestie i wilkołaki z Klanu Czarnej Krwi.",
+"features": \[
+"Dzika kryjówka dla ściganych załóg pirackich",
+"Ciągłe zagrożenie ze strony wilkołaków z głębi wyspy",
+"Brak patroli Amnu i Zakonu Rycerskiego"
+\]
+},
+{
+"id": "wyspa-oman",
+"name": "Wyspa Oman",
+"category": "przeklete",
+"x": 19.0,
+"y": 17.8,
+"region": "Wyspy Moonshae",
+"faction": "Fomorianie, Olbrzymy i Potwory z Podmroku",
+"desc": "Dawna baza wikingów, obecnie całkowicie opanowana przez fomorów, olbrzymy oraz potwory wyłaniające się z Podmroku.",
+"features": \[
+"Omijana szerokim łukiem przez wszystkich marynarzy",
+"Ruiny dawnych twierdz pełne zapomnianych skarbów",
+"Przejścia prowadzące w głąb Podmroku"
+\]
+},
+{
+"id": "brynnlaw",
+"name": "Brynnlaw",
+"category": "miasta",
+"isMajor": false,
+"x": 34.5,
+"y": 31.8,
+"region": "Morze Mieczy",
+"faction": "Niezależny Port Piratów i Kupców",
+"desc": "Neutralna wyspa-port na skrzyżowaniu szlaków między Moonshae, Amnem a Wyspami Nelanther. Miejsce tajnych spotkań, przemytu i cichego rozejmu.",
+"features": \[
+"Ciche zawieszenie broni między kapitanami różnych bander",
+"Targowisko informacji, map i kontrabandy",
+"Więzienie Czarowięzy (Spellhold) na klifie dla magów pojmanych przez Zakapturzonych z Athkatli"
+\]
+},
+{
+"id": "skaug",
+"name": "Skaug",
+"category": "stolice",
+"x": 31.5,
+"y": 41.5,
+"region": "Wyspy Nelanther",
+"faction": "Wolni Piraci (Rada Kapitanów)",
+"desc": "Zbudowane na wrakach i klifach serce bandyckiej demokracji na Wyspach Nelanther. Stąd wyruszają rajdy na Kanał Asavira i Wyścig.",
+"features": \[
+"Klify Bocianiego Gniazda z systemem luster i fałszywych latarni",
+"Rada Kapitanów rozstrzygająca spory o pryzy",
+"Cichy kanał przerzutowy łupów do Murann"
+\]
+},
+{
+"id": "skala-zakonu",
+"name": "Skała Zakonu",
+"category": "stolice",
+"x": 42.4,
+"y": 41.8,
+"region": "Półwysep Velen",
+"faction": "Zakon Rycerski (Flota Paladynów)",
+"desc": "Potężna morska cytadela na zachodnim cyplu Półwyspu Velen, strzegąca wschodniego brzegu Kanału Asavira przed flotami piratów i potworów z Murann.",
+"features": \[
+"Główna baza ciężkich karak wojennych Zakonu",
+"Łańcuchy portowe i wielkie latarnie ostrzegawcze",
+"Bezwzględne patrole ścigające przemytników i piratów"
+\]
+},
+{
+"id": "murann",
+"name": "Murann",
+"category": "stolice",
+"x": 55.2,
+"y": 39.8,
+"region": "Muranndin",
+"faction": "Państwo Potworów (Ogry Magowie)",
+"desc": "Dawny port Amnu zdobyty przez hordy potworów i rządzony twardą ręką przez ogrzych magów. Dziś to potężna stocznia i pralnia łupów z Nelanther.",
+"features": \[
+"Tanie i szybkie stocznie remontujące pirackie kadłuby",
+"Brak pytań o pochodzenie towaru w zamian za złoto i żelazo",
+"Blokuje lądowy przesmyk na Półwysep Velen"
+\]
+},
+{
+"id": "zazesspur",
+"name": "Zazesspur",
+"category": "miasta",
+"isMajor": true,
+"x": 59.8,
+"y": 54.8,
+"region": "Tethyr",
+"faction": "Królestwo Tethyru / Gildie Kupieckie",
+"desc": "Kosmopolityczny, bogaty port Tethyru w połowie drogi między Amnem a Calimshanem. Centrum handlu winem, mapami morskimi oraz listami kaperskimi.",
+"features": \[
+"Największy port przeładunkowy między północą a południem",
+"Rynek ubezpieczeń morskich i wywiadu handlowego",
+"Brama do szlaków prochu z Lantanu"
+\]
+},
+{
+"id": "memnon",
+"name": "Czerwony Port w Memnon",
+"category": "miasta",
+"isMajor": true,
+"x": 60.5,
+"y": 66.0,
+"region": "Calimshan",
+"faction": "Korsarze Miast-Portów / Taifa",
+"desc": "Północna twierdza morska Calimshanu o murach z czerwonego piaskowca. Baza szybkich szebek korsarskich operujących u wybrzeży Tethyru.",
+"features": \[
+"Zmilitaryzowane doki Gildii Kapitanów (Taify)",
+"Punkt werbunku najemnych załóg i kaperów",
+"Cło wojenne na statki płynące z północy"
+\]
+},
+{
+"id": "calimport",
+"name": "Calimport",
+"category": "stolice",
+"x": 64.5,
+"y": 78.0,
+"region": "Calimshan",
+"faction": "Paszowie Calimportu / Gildia Kapitanów (Taifa)",
+"desc": "Labiryntowa metropolia na skraju Pustyni Calim i Lśniącego Morza. Dom potężnej Taify, jedwabnych bazarów i niesławnego Bazaru Kajdan.",
+"features": \[
+"Główny port docelowy przypraw z Portu Nyanzaru",
+"Bazar Kajdan — oficjalny rynek okupów za jeńców",
+"Sieć dzielnic (drudachów) kontrolowanych przez paszów"
+\]
+},
+{
+"id": "reda-sambaru",
+"name": "Reda Sambaru (Lantan)",
+"category": "miasta",
+"isMajor": false,
+"x": 20.5,
+"y": 69.5,
+"region": "Lantan",
+"faction": "Gnomy z Lantanu (Wyznawcy Gonda)",
+"desc": "Pływające targowisko zakotwiczone na redzie izolacjonistycznej wyspy wynalazców. Obcym nie wolno schodzić na ląd — cały handel prochem odbywa się na barkach.",
+"features": \[
+"Światowy monopol na proch dymny i broń palną",
+"Precyzyjne lunety, chronometry i mechanizmy okrętowe",
+"Tajne kontakty z nawigatorami z Laerakond"
+\]
+},
+{
+"id": "port-nyanzaru",
+"name": "Port Nyanzaru",
+"category": "stolice",
+"x": 36.5,
+"y": 83.2,
+"region": "Chult",
+"faction": "Książęta Kupieccy i Admirałowie Antykolonialni",
+"desc": "Tętniące życiem, niezależne państwo-miasto u wrót dżungli Chultu. Jego bogactwo opiera się na przyprawach, rzadkim drewnie i twardej obronie przed kolonizatorami.",
+"features": \[
+"Siedmiu Książąt Kupieckich kontrolujących monopole",
+"System paszportów morskich Dastak",
+"Wejścia do zatoki strzeże smoczy żółw Aremag"
+\]
+},
+{
+"id": "forteca-kla",
+"name": "Forteca Kła",
+"category": "wioski",
+"x": 34.4,
+"y": 78.6,
+"region": "Zatoka Chultu",
+"faction": "Admirałowie Antykolonialni",
+"desc": "Ufortyfikowana placówka morska strzegąca wejścia do Zatoki Chultu. Jej szybkie okręty kontrolują paszporty Dastak i odpierają piratów.",
+"features": \[
+"Baza patroli kontrolujących wejście do zatoki",
+"Współpracuje z sygnałami ostrzegawczymi przed Aremagiem",
+"Zaopatrywana w działa z Lantanu"
+\]
+},
+{
+"id": "fort-beluarian",
+"name": "Fort Beluarian",
+"category": "wioski",
+"x": 42.2,
+"y": 81.8,
+"region": "Chult",
+"faction": "Płomienna Pięść (Wrota Baldura)",
+"desc": "Kolonialna twierdza Płomiennej Pięści wzniesiona na skraju dżungli na wschód od Portu Nyanzaru. Wydaje zezwolenia na wyprawy w głąb Chultu.",
+"features": \[
+"Jedyny przyczółek Wrót Baldura na dalekim południu",
+"Zależny od nieregularnych konwojów z północy",
+"Ciągłe tarcia z Admirałami z Portu Nyanzaru"
+\]
+},
+{
+"id": "bezwietrzne-cmentarzysko",
+"name": "Bezwietrzne Cmentarzysko",
+"category": "przeklete",
+"x": 28.8,
+"y": 55.8,
+"region": "Morze Bez Śladu",
+"faction": "Nekro-Flota / Krab-Galeon",
+"desc": "Strefa wiecznej flauty i zgniłych wodorostów usiana wrakami z ostatnich stuleci. Statki bez wioseł lub magii wiatru często nigdy stąd nie wracają.",
+"features": \[
+"Nagły zanik wiatru i gęste, duszące opary",
+"Plotki o ogromnym Krabie-Galeonie żerującym na wrakach",
+"Cenne ładunki zatopionych Złotych Galeonów"
+\]
+},
+{
+"id": "wedrujaca-metropolia",
+"name": "Wędrująca Metropolia",
+"category": "stolice",
+"isMovableToken": true,
+"x": 16.0,
+"y": 50.0,
+"region": "Morze Bez Śladu",
+"faction": "Pływające Państwo-Miasto (Tkacze Mgieł)",
+"desc": "Wielki Krąg dziesiątek spiętych łańcuchami dżonek i barek dryfujący po Morzu Bez Śladu w całunie magicznej mgły. Przeciągnij token po mapie, gdy miasto zmieni kurs.",
+"features": \[
+"Ruchomy token — przeciągaj w dowolnym momencie sesji",
+"Pośrednik w tajnym handlu z Laerakond",
+"Dostęp tylko z pilotem Tkaczy Mgieł"
+\]
+},
+{
+"id": "dalekie-horyzonty",
+"name": "Dalekie Horyzonty",
+"category": "horyzonty",
+"x": 5.5,
+"y": 56.0,
+"region": "Zachodni Ocean",
+"faction": "Maztika & Laerakond",
+"desc": "Dalekie kontynenty leżące tygodnie żeglugi na zachód za Morzem Bez Śladu.",
+"articles": \[
+{
+"title": "Maztika (Port Helma)",
+"region": "Prawdziwy Świat — Zachód",
+"faction": "Kolonie Amnu / Zakon Złotego Legionu",
+"desc": "Powrócony z Abeiru kontynent na dalekim zachodzie. Amn utrzymuje tam ufortyfikowany Port Helma, z którego wypływają ciężkie Złote Galeony wyładowane złotem, srebrem i egzotycznymi dobrami.",
+"features": \[
+"Źródło bogactwa Rady Pięciu w Athkatli",
+"Dwa szlaki powrotne: Północny (przez Snowdown) i Południowy (przez Wyścig)",
+"Niebezpieczny rejs przez otwarty ocean pełen sztormów"
+\]
+},
+{
+"title": "Laerakond (Powrócony Abeir)",
+"region": "Nowy Kontynent — Zachód",
+"faction": "Smoczy Władcy & Niezależni Nawigatorzy",
+"desc": "Ląd przeniesiony podczas Plagi Czarów, pełen obcych kruszców, ruin i magii nieznanej w Faerûnie. Oficjalny handel nie istnieje, ale Lantan i Wędrująca Metropolia strzegą map tajnych prądów.",
+"features": \[
+"Mapy tajnych prądów oceanicznych są cenniejsze niż ładunek",
+"Źródło rzadkich minerałów i zakazanych artefaktów",
+"Główny cel przemytników z Wędrującej Metropolii"
+\]
+}
+\]
+}
+\],
+"politicalFactions": \[
+{
+"id": "pol-amn",
+"name": "Amn",
+"subtitle": "Imperium Kupieckie • Rada Pięciu",
+"type": "Mocarstwo Lądowe & Kolonialne",
+"color": "#f59e0b",
+"emblemX": 65.5,
+"emblemY": 26.8,
+"zoom": 1.9,
+"tags": \["Złote Galeony", "Okupacja Snowdown", "Złodzieje Cienia", "Czarowięzy"\],
+"desc": "Najbogatsze mocarstwo kupieckie Morza Mieczy. Kontroluje kontynentalne serce wokół Athkatli oraz zamorską bazę zaopatrzeniową na okupowanym Snowdown. W cieniu Dzielnicy Portowej operują Złodzieje Cienia, a Zakapturzeni Czarodzieje zsyłają nielegalnych magów do więzienia Czarowięzy (Spellhold) na Brynnlaw.",
+"features": \[
+"Podwójny zasięg: kontynent + enklawa na Snowdown (Moonshae)",
+"Złodzieje Cienia i wojna szpiegów wokół rozkładów Złotych Galeonów",
+"Bezwzględne egzekwowanie zakazu magii (zesłania do Czarowięzów na Brynnlaw)"
+\],
+"linkedLocations": \["athkatla", "snowdown"\],
+"icon": "",
+"shapes": \[
+{ "kind": "land", "points": "518,176 575,168 652,158 742,162 812,196 818,266 785,332 728,362 642,358 588,366 552,374 532,352 538,314 535,275 516,244 508,205" },
+{ "kind": "land", "points": "266,282 288,274 300,290 292,312 268,318 254,302" }
+\]
+},
+{
+"id": "pol-tethyr",
+"name": "Tethyr",
+"subtitle": "Królestwo Odrodzone • Korona i Gildie",
+"type": "Królestwo Lądowe",
+"color": "#38bdf8",
+"emblemX": 71.5,
+"emblemY": 54.8,
+"zoom": 1.95,
+"tags": \["Port Zazesspur", "Las Wealdath", "Listy Kaperskie"\],
+"desc": "Rozległe królestwo rozciągające się od puszczy Wealdath po rzekę Sulduskoon. Po wojnie domowej odbudowuje flotę i pośredniczy w handlu między północą a Calimshanem.",
+"features": \[
+"Zazesspur stanowi główny port przeładunkowy i rynek informacji",
+"Utrzymuje napięty rozejm z Muranndin i Calimshanem",
+"Wspiera nieoficjalnych kaprów przeciwko piratom z Nelanther"
+\],
+"linkedLocations": \["zazesspur"\],
+"icon": "",
+"shapes": \[
+{ "kind": "land", "points": "642,360 732,364 828,395 872,475 868,562 825,622 745,638 662,640 612,648 598,608 596,552 562,548 538,532 548,504 592,486 602,455 612,414 636,386" }
+\]
+},
+{
+"id": "pol-calimshan",
+"name": "Calimshan",
+"subtitle": "Korsarze Miast-Portów • Paszowie i Taifa",
+"type": "Frakcja Morska & Imperium Pustynne",
+"color": "#f43f5e",
+"emblemX": 69.5,
+"emblemY": 74.5,
+"zoom": 2.0,
+"tags": \["Gildia Taifa", "Bazar Kajdan", "Korsarze z Memnon"\],
+"desc": "Starożytne imperium pustynne nad Lśniącym Morzem. Jego potęgę morską tworzy Gildia Kapitanów (Taifa), łącząca handel jedwabiem z licencjonowanym korsarstwem.",
+"features": \[
+"Kontroluje oba wielkie porty południa: Calimport i Memnon",
+"Prowadzi zyskowny handel z Portem Nyanzaru przez Lśniące Morze",
+"Bazar Kajdan wyznacza taryfy wykupu dla porwanych żeglarzy"
+\],
+"linkedLocations": \["calimport", "memnon"\],
+"icon": "",
+"shapes": \[
+{ "kind": "land", "points": "605,654 662,646 745,646 828,658 882,712 872,784 790,802 702,800 645,784 585,782 548,766 542,732 568,694" }
+\]
+},
+{
+"id": "pol-muranndin",
+"name": "Muranndin",
+"subtitle": "Państwo Potworów • Ogry Magowie",
+"type": "Królestwo Potworów",
+"color": "#a855f7",
+"emblemX": 55.2,
+"emblemY": 39.8,
+"zoom": 2.4,
+"tags": \["Stocznie Murann", "Pralnia Łupów", "Przesmyk Velen"\],
+"desc": "Zorganizowane państwo ogrów, trolli i goblinoidów kontrolujące Murann oraz lądowy przesmyk Półwyspu Velen. Zaskakująco pragmatyczny partner handlowy dla piratów.",
+"features": \[
+"Odcina Zakon Rycerski na cyplu Velen od reszty kontynentu",
+"Remontuje uszkodzone statki Wolnych Piratów bez pytań",
+"Zagrożenie dla południowej granicy Amnu i północnego Tethyru"
+\],
+"linkedLocations": \["murann"\],
+"icon": "",
+"shapes": \[
+{ "kind": "land", "points": "482,428 518,408 552,384 588,368 638,362 634,386 610,414 574,424 532,426 502,446 482,452" }
+\]
+},
+{
+"id": "pol-zakon",
+"name": "Zakon Rycerski",
+"subtitle": "Flota Paladynów • Półwysep Velen",
+"type": "Frakcja Morska (1 z 5)",
+"color": "#60a5fa",
+"emblemX": 43.2,
+"emblemY": 42.2,
+"zoom": 2.5,
+"tags": \["Skała Zakonu", "Kontrola Asavira", "Ciężkie Karaki"\],
+"desc": "Zdyscyplinowany zakon rycersko-morski kontrolujący ufortyfikowany zachodni cypel Półwyspu Velen. Jego ciężkie karaki pobierają zbrojne myto i polują na piratów.",
+"features": \[
+"Kontroluje wschodnią flankę Kanału Asavira i Wyścigu",
+"Otoczony od lądu przez Muranndin, polega na flocie",
+"Śmiertelny wróg Wolnych Piratów ze Skaug"
+\],
+"linkedLocations": \["skala-zakonu"\],
+"icon": "",
+"shapes": \[
+{ "kind": "land", "points": "412,426 434,402 464,402 482,426 480,454 452,468 424,454" },
+{ "kind": "sea", "points": "386,386 446,374 494,398 480,484 416,492 380,446" }
+\]
+},
+{
+"id": "pol-piraci",
+"name": "Wolni Piraci",
+"subtitle": "Bandycka Demokracja • Wyspy Nelanther",
+"type": "Frakcja Morska (1 z 5)",
+"color": "#c084fc",
+"emblemX": 31.5,
+"emblemY": 44.5,
+"zoom": 2.35,
+"tags": \["Port Skaug", "Rada Kapitanów", "Zasadzki w Wyścigu"\],
+"desc": "Luźna konfederacja kapitanów pirackich rządząca archipelagiem Wysp Nelanther. Kontroluje zachodnią stronę Kanału Asavira i poluje na Złote Galeony.",
+"features": \[
+"Szybkie slupy i brygantyny ukryte w setkach zatoczek",
+"Cichy układ handlowy z potwornymi stoczniami w Murann",
+"Główny rywal Zakonu Rycerskiego i konwojów Amnu"
+\],
+"linkedLocations": \["skaug", "brynnlaw"\],
+"icon": "",
+"shapes": \[
+{ "kind": "sea", "points": "254,386 334,370 384,404 378,492 338,536 268,524 244,460" }
+\]
+},
+{
+"id": "pol-lantan",
+"name": "Lantan",
+"subtitle": "Wyspa Wynalazców • Wyznawcy Gonda",
+"type": "Państwo-Wyspa & Monopol",
+"color": "#fb923c",
+"emblemX": 19.5,
+"emblemY": 66.5,
+"zoom": 2.35,
+"tags": \["Monopol Prochu", "Reda Sambaru", "Izolacjonizm"\],
+"desc": "Zaawansowany technologicznie archipelag gnomów i ludzi oddanych Gondowi. Obcym nie wolno stawiać stopy na lądzie — cały handel prochem dymnym odbywa się na Redzie Sambaru.",
+"features": \[
+"Obejmuje główną wyspę, południową wyspę z Anchoril oraz Redę Sambaru",
+"Jedyne legalne źródło prochu dymnego i broni palnej",
+"Strzeże tajnych szlaków na Powrócony Abeir (Laerakond)"
+\],
+"linkedLocations": \["reda-sambaru"\],
+"icon": "",
+"shapes": \[
+{ "kind": "land", "points": "156,612 198,598 225,620 218,664 188,682 152,658" },
+{ "kind": "land", "points": "174,704 222,692 250,724 234,766 188,762 164,732" },
+{ "kind": "sea", "points": "140,596 226,584 268,684 250,782 160,776 136,672" }
+\]
+},
+{
+"id": "pol-chult",
+"name": "Port Nyanzaru",
+"subtitle": "Książęta Kupieccy i Admirałowie Antykolonialni",
+"type": "Państwo-Miasto & Frakcja Morska",
+"color": "#10b981",
+"emblemX": 36.5,
+"emblemY": 83.2,
+"zoom": 2.35,
+"tags": \["Państwo-Miasto", "Smoczy Żółw Aremag", "Paszporty Dastak"\],
+"desc": "W dzikich dżunglach Chultu nie istnieją tradycyjne państwa — jedyną zorganizowaną potęgą jest bogate państwo-miasto Port Nyanzaru oraz jego flota Admirałów Antykolonialnych.",
+"features": \[
+"Kontroluje samo miasto, Zatokę Chultu oraz północno-zachodni pas wybrzeża",
+"Egzekwuje paszporty morskie Dastak z Fortecy Kła",
+"Utrzymuje niezależność dzięki sojuszowi z Aremagiem i dostawom prochu z Lantanu"
+\],
+"linkedLocations": \["port-nyanzaru", "forteca-kla"\],
+"icon": "",
+"shapes": \[
+{ "kind": "land", "points": "350,820 378,816 385,842 362,850 346,838" },
+{ "kind": "sea", "points": "226,856 276,826 312,796 320,744 355,716 406,720 438,754 424,790 388,808 384,846 346,848 332,818 296,834 242,872" }
+\]
+},
+{
+"id": "pol-moonshae",
+"name": "Wysokie Królestwo Moonshae",
+"subtitle": "Celtyccy Ffolk • Król Derid Kendrick",
+"type": "Królestwo Archipelagu",
+"color": "#2dd4bf",
+"emblemX": 23.2,
+"emblemY": 12.0,
+"zoom": 2.05,
+"tags": \["Alaron i Moray", "Księżycowe Studnie", "Listy Kaperskie"\],
+"desc": "Tradycyjne królestwo rdzennych Ffolk ze stolicą w Caer Callidyrr na wyspie Alaron, z niepewnymi wpływami na dzikiej wyspie Moray. Słabnący król Derid Kendrick szuka sojuszników przeciwko amneńskiej okupacji Snowdown i najazdom z północy.",
+"features": \[
+"Kontroluje Alaron oraz (przerywaną linią wpływów) dziką wyspę Moray",
+"Po cichu wydaje listy kaperskie na amneńskie konwoje z drewnem i srebrem",
+"Ochrona świętych Księżycowych Studni i kult Matki Ziemi"
+\],
+"linkedLocations": \["caer-callidyrr", "caer-moray"\],
+"icon": "",
+"shapes": \[
+{ "kind": "land", "points": "248,14 217,54 185,49 191,107 200,151 228,199 257,248 277,252 283,177 263,120 269,67 257,18" },
+{ "kind": "sea", "points": "125,239 108,252 108,287 122,309 145,318 145,270 137,248" }
+\]
+},
+{
+"id": "pol-sarifal",
+"name": "Królestwo Sarifal",
+"subtitle": "Elfy z Baśniowej Dziczy • Wysoka Pani Ordalf",
+"type": "Królestwo Feywildu",
+"color": "#e879f9",
+"emblemX": 20.6,
+"emblemY": 27.5,
+"zoom": 2.15,
+"tags": \["Wyspa Gwynneth", "Magiczna Mgła", "Karador"\],
+"desc": "Baśniowe królestwo LeShay i Eladrinów rządzone z kryształowego Karadoru na wyspie Gwynneth. Wybrzeża spowija nienaturalna mgła chroniąca przed obcymi flotami i ukrywająca przejścia do Feywildu.",
+"features": \[
+"Otaczająca wyspę mgła pozwala zgubić pościg Amnu lub Zakonu Rycerskiego",
+"Ryzyko anomalii czasowych i wiążących baśniowych przysiąg",
+"Nieufny dystans wobec ludzi, lecz ostry sprzeciw wobec wycinki na Snowdown"
+\],
+"linkedLocations": \["karador"\],
+"icon": "",
+"shapes": \[
+{ "kind": "land", "points": "214,208 180,234 157,274 157,309 177,318 223,327 194,354 188,393 211,389 231,354 260,323 243,283 246,243 228,217" }
+\]
+},
+{
+"id": "pol-northlanders",
+"name": "Ludzie Północy",
+"subtitle": "Jarlowie z Norland • Flota Drakkarów",
+"type": "Łupieżcy Morscy",
+"color": "#7dd3fc",
+"emblemX": 11.2,
+"emblemY": 14.5,
+"zoom": 2.1,
+"tags": \["Rogarsheim", "Strefa Rajdów", "Najemni Berserkerzy"\],
+"desc": "Wojownicze klany wikingów władające północną wyspą Norland oraz sąsiednimi wysepkami. Z tutejszych stoczni wypływają szybkie drakkary łupiące szlaki Amnu, a jarlowie wynajmują berserkerów jako piechotę morską.",
+"features": \[
+"Główny port i stocznie drakkarów w Rogarsheim",
+"Aktywna strefa rajdów drakkarów u północnych wybrzeży Moonshae",
+"Kult Tempusa, Auril i Talosa; wyspa Oman obok pozostaje opanowana przez fomorów"
+\],
+"linkedLocations": \["rogarsheim"\],
+"icon": "",
+"shapes": \[
+{ "kind": "land", "points": "162,14 102,76 79,85 79,160 96,190 93,230 128,217 137,177 128,124 142,76 171,23" }
+\]
+},
+{
+"id": "pol-baldur",
+"name": "Wrota Baldura",
+"subtitle": "Wolne Miasto, Płomienna Pięść & Gildia",
+"type": "Państwo-Miasto & Enklawa",
+"color": "#e2e8f0",
+"emblemX": 49.5,
+"emblemY": 5.5,
+"zoom": 2.1,
+"tags": \["Płomienna Pięść", "Gildia w Dolnym Mieście", "Fort Beluarian"\],
+"desc": "Potężna republika kupiecka na północy i główny rywal Amnu. Utrzymuje wpływy na Morzu Mieczy dzięki Płomiennej Pięści (stacjonującej też w Forcie Beluarian na Chulcie), a w cieniu Dolnego Miasta działa Gildia Dziewięciopalcej Keene — po cichu tolerowana, gdy ciosy piratów osłabiają handel Amnu.",
+"features": \[
+"Kontroluje północny kraniec mapy oraz enklawę Fortu Beluarian na Chulcie",
+"Gildia w Dolnym Mieście kontroluje doki i cichy rynek łupów zrabowanych statkom Amnu",
+"Utrzymuje polityczną równowagę wobec ekspansji Amnu"
+\],
+"linkedLocations": \["wrota-baldura", "fort-beluarian"\],
+"icon": "",
+"shapes": \[
+{ "kind": "land", "points": "454,10 554,10 564,56 518,72 474,60" },
+{ "kind": "land", "points": "408,804 438,804 442,832 412,834" }
+\]
+},
+{
+"id": "pol-metropolia",
+"name": "Pływające Państwo",
+"subtitle": "Wędrująca Metropolia • Tkacze Mgieł",
+"type": "Frakcja Morska (1 z 5)",
+"color": "#a78bfa",
+"dynamicTokenId": "wedrujaca-metropolia",
+"emblemX": 16.0,
+"emblemY": 50.0,
+"zoom": 2.3,
+"tags": \["Ruchoma Strefa", "Handel z Laerakond", "Całun Mgły"\],
+"desc": "Mobilna flota-państwo dryfująca po Morzu Bez Śladu. Jej strefa wpływów przesuwa się razem z tokenem Wędrującej Metropolii.",
+"features": \[
+"Strefa wpływów automatycznie podąża za ruchomym tokenem",
+"Główny pośrednik w przemycie artefaktów z Laerakond",
+"Ukryta w magicznej mgle przed flotami Amnu i Zakonu"
+\],
+"linkedLocations": \["wedrujaca-metropolia"\],
+"icon": "",
+"shapes": \[
+{ "kind": "dynamic-circle", "r": 58 }
+\]
+}
+\],
+"tradeHubs": \[
+{
+"id": "hub-athkatla",
+"locId": "athkatla",
+"name": "Athkatla",
+"affiliation": "Amn • Rada Pięciu & Złodzieje Cienia",
+"color": "#f59e0b",
+"x": 53.5,
+"y": 27.5,
+"exports": \["Złote sztaby", "Towary z Maztiki", "Luksusy"\],
+"imports": \["Drewno okrętowe", "Proch dymny", "Egzotyka z Chultu"\],
+"tolls": "Wysokie cła portowe, łapówki w Dzielnicy Portowej oraz bezwzględny zakaz magii bez licencji Zakapturzonych (groźba zesłania do Czarowięzów).",
+"leverage": "W dokach trwa cicha wojna szpiegów i Złodziei Cienia o rozkłady rejsów Złotych Galeonów — mimo tarć inne państwa unikają otwartej wojny z Amnem, bo trzymają tu kapitał.",
+"desc": "Finansowe centrum regionu i cel obu szlaków Złotych Galeonów z Maztiki. Tutejsze domy kupieckie, banki i Złodzieje Cienia wyznaczają kursy wymiany na całym wybrzeżu.",
+"icon": ""
+},
+{
+"id": "hub-baldur",
+"locId": "wrota-baldura",
+"name": "Wrota Baldura",
+"affiliation": "Wybrzeże Mieczy • Rada Czterech & Gildia",
+"color": "#38bdf8",
+"x": 49.5,
+"y": 3.5,
+"exports": \["Stal i broń", "Kontrakty najemnicze", "Futra północy"\],
+"imports": \["Złoto", "Łupy zrabowane statkom Amnu (Gildia)", "Jedwabie i przyprawy"\],
+"tolls": "Opłata kotwiczna Rady Czterech, zniżki dla konwojów Płomiennej Pięści oraz nieoficjalna prowizja Gildii w Dolnym Mieście.",
+"leverage": "Oficjalnie port tępi piratów, ale Gildia Dziewięciopalcej Keene i tutejsi kupcy po cichu skupują łupy zrabowane konkurencji z Amnu, a ich szpiedzy polują na rozkłady Złotych Galeonów.",
+"desc": "Północna brama handlowa Wybrzeża Mieczy. Stąd wypływają konwoje zaopatrzeniowe dla Płomiennej Pięści w odległym Forcie Beluarian.",
+"icon": ""
+},
+{
+"id": "hub-mintarn",
+"locId": "mintarn",
+"name": "Mintarn",
+"affiliation": "Morze Mieczy • Tyran Tarlo & Smok Hoondarrh",
+"color": "#f97316",
+"x": 30.6,
+"y": 4.0,
+"exports": \["Najemnicy i abordaż", "Szybkie okręty", "Naprawy stoczniowe"\],
+"imports": \["Złoto (trybut dla czerwonego smoka Hoondarrha)", "Żelazo"\],
+"tolls": "Szara strefa — brak pytań o banderę, podatek smoczy pobierany wyłącznie w złocie.",
+"leverage": "Żadna flota nie waży się blokować Mintarn, bo dopóki wyspa opłaca trybut, czerwony smok Hoondarrh spopiela każdego agresora podchodzącego pod redę.",
+"desc": "Niezależna wyspa stoczniowców i najemników strzegąca północnej bramy na Moonshae. Idealny port szarej strefy do szybkiego remontu kadłuba i rekrutacji doświadczonych abordażystów.",
+"icon": ""
+},
+{
+"id": "hub-callidyrr",
+"locId": "caer-callidyrr",
+"name": "Caer Callidyrr",
+"affiliation": "Wysokie Królestwo Moonshae • Król Derid Kendrick",
+"color": "#2dd4bf",
+"x": 24.2,
+"y": 11.8,
+"exports": \["Drewno", "Ciche listy kaperskie na Amn", "Wełna i skóry"\],
+"imports": \["Broń i pancerze", "Sojusznicy i najemnicy", "Sól i zboże"\],
+"tolls": "Królewskie cła Ffolk z wyraźnymi ulgami portowymi dla wrogów okupacji Amnu.",
+"leverage": "Dwór króla Derida Kendricka nie może wypowiedzieć Amnowi otwartej wojny, ale hojnie wynagradza kapitanów nękających konwoje ze Snowdown.",
+"desc": "Największy port cywilizowanej części Moonshae na wyspie Alaron. Centrum morskiego handlu Ffolk oraz ciche zaplecze dyplomatyczne dla kaprów polujących na amneńskie statki.",
+"icon": ""
+},
+{
+"id": "hub-snowdown",
+"locId": "snowdown",
+"name": "Snowdown",
+"affiliation": "Wyspy Moonshae • Okupacja Amnu",
+"color": "#eab308",
+"x": 28.6,
+"y": 29.4,
+"exports": \["Drewno okrętowe", "Srebro", "Smoła i maszty"\],
+"imports": \["Żelazo", "Żywność z Amnu", "Żołd garnizonu"\],
+"tolls": "Wojskowy monopol Amnu — obcym statkom grozi konfiskata ładunku bez glejtu Rady Pięciu.",
+"leverage": "Ciągłe ryzyko sabotażu ze strony lokalnych druidów i partyzantów (wspieranych przemytem broni) grozi odcięciem Północnego Szlaku Złotych Galeonów od dostaw drewna, srebra i bazy naprawczej.",
+"desc": "Wyspa intensywnie eksploatowana przez Amn z powodu prastarego drewna okrętowego i złóż srebra. Służy jako przystanek naprawczy dla Złotych Galeonów, lecz jej składy i konwoje stale nęka sabotaż lokalnych druidów.",
+"icon": ""
+},
+{
+"id": "hub-skaug",
+"locId": "skaug",
+"name": "Skaug",
+"affiliation": "Wyspy Nelanther • Wolni Piraci",
+"color": "#c084fc",
+"x": 31.5,
+"y": 41.5,
+"exports": \["Zrabowane ładunki", "Rum", "Fałszywe dokumenty"\],
+"imports": \["Proch dymny", "Liny i żagle", "Naprawy kadłubów"\],
+"tolls": "Dziesięcina od pryzu dla Rady Kapitanów i opłata za bezpieczne kotwicowisko pod Klify Bocianiego Gniazda.",
+"leverage": "Rada Kapitanów niepisanie oszczędza przemytników dostarczających proch z Lantanu — jego brak natychmiast sparaliżowałby flotę piratów.",
+"desc": "Największy port bandyckiej demokracji na Wyspach Nelanther. Wszystko, co padnie łupem w Kanale Asavira i Wyścigu, trafia na tutejsze nabrzeża.",
+"icon": ""
+},
+{
+"id": "hub-murann",
+"locId": "murann",
+"name": "Murann",
+"affiliation": "Muranndin • Państwo Potworów",
+"color": "#a855f7",
+"x": 55.2,
+"y": 39.8,
+"exports": \["Tanie stocznie", "Broń ciężka", "Przerzut kontrabandy"\],
+"imports": \["Złoto", "Łupy z Nelanther", "Proch dymny"\],
+"tolls": "Brak pytań o pochodzenie towaru w zamian za ryczałt w złocie lub żelazie dla ogrzych zarządców portu.",
+"leverage": "Cichy pakt handlowy między Murann a Skaug pozwala obu stronom omijać blokadę Zakonu Rycerskiego.",
+"desc": "Potworny port na przesmyku Velen, utrzymujący się z remontów statków i obrotu towarami, których nie wolno pokazywać w portach Amnu ani Tethyru.",
+"icon": ""
+},
+{
+"id": "hub-zazesspur",
+"locId": "zazesspur",
+"name": "Zazesspur",
+"affiliation": "Tethyr • Korona i Gildie",
+"color": "#38bdf8",
+"x": 59.8,
+"y": 54.8,
+"exports": \["Mapy i listy kaperskie", "Wina Tethyru", "Zboże i płótno"\],
+"imports": \["Proch z Lantanu", "Przyprawy", "Złoto"\],
+"tolls": "Umiarkowane cła królewskie; półoficjalny handel listami kaperskimi i ubezpieczeniami morskimi.",
+"leverage": "Wszystkie frakcje tolerują tutejszy rynek informacji — zniszczenie Zazesspur odcięłoby wywiad każdemu graczowi naraz.",
+"desc": "Kosmopolityczny port w połowie drogi między Amnem a Calimshanem. Miejsce, gdzie najłatwiej przeładować towar lub kupić harmonogram konwojów.",
+"icon": ""
+},
+{
+"id": "hub-memnon",
+"locId": "memnon",
+"name": "Memnon i Myratma",
+"affiliation": "Calimshan • Czerwony Port i Myratma",
+"color": "#fb7185",
+"x": 60.5,
+"y": 66.0,
+"exports": \["Broń korsarska", "Dywany i skóry", "Najemne załogi"\],
+"imports": \["Drewno", "Niewolnicy", "Proch dymny"\],
+"tolls": "Licencje korsarskie Gildii Kapitanów (Taify) oraz cło wojenne na towary z Tethyru.",
+"leverage": "Korsarze z Memnon i kupcy z Zazesspur utrzymują niepisane zawieszenie broni w czasie wielkich jarmarków jesiennych.",
+"desc": "Zmilitaryzowany zespół portowy Memnon i Myratmy na północnej granicy Calimshanu, obsługujący zarówno legalną żeglugę przybrzeżną, jak i wypady korsarskie na północ.",
+"icon": ""
+},
+{
+"id": "hub-calimport",
+"locId": "calimport",
+"name": "Calimport",
+"affiliation": "Calimshan • Paszowie i Taifa",
+"color": "#f43f5e",
+"x": 64.5,
+"y": 78.0,
+"exports": \["Jedwabie i pachnidła", "Klejnoty", "Niewolnicy (Bazar Kajdan)"\],
+"imports": \["Egzotyka z Chultu", "Proch z Lantanu", "Stal z północy"\],
+"tolls": "Wielowarstwowe cła drudachów, licencje Taify oraz oficjalne taryfy wykupu jeńców na Bazarze Kajdan.",
+"leverage": "Calimport i Port Nyanzaru unikają otwartej wojny morskiej, bo handel przez Lśniące Morze finansuje obie floty.",
+"desc": "Kolosalny port nad Lśniącym Morzem, gdzie Gildia Kapitanów (Taifa) kontroluje ruch statków i negocjuje okupy za porwanych arystokratów.",
+"icon": ""
+},
+{
+"id": "hub-lantan",
+"locId": "reda-sambaru",
+"name": "Reda Sambaru",
+"affiliation": "Lantan • Gnomy i Wyznawcy Gonda",
+"color": "#fb923c",
+"x": 20.5,
+"y": 69.5,
+"exports": \["Proch dymny", "Broń palna", "Lunety i instrumenty"\],
+"imports": \["Rzadkie minerały", "Artefakty z Laerakond", "Złoto"\],
+"tolls": "Całkowity zakaz wstępu na ląd dla obcych; handel wyłącznie na barkach za glejtem celnym Gonda i limity prochu.",
+"leverage": "Żadna flota nie odważy się zaatakować Lantanu — wyspa ma monopol na proch dymny i może nałożyć embargo na agresora.",
+"desc": "Pływające targowisko zakotwiczone przed izolacjonistyczną wyspą wynalazców. Serce monopolu na proch dymny i precyzyjną optykę morską.",
+"icon": ""
+},
+{
+"id": "hub-nyanzaru",
+"locId": "port-nyanzaru",
+"name": "Port Nyanzaru",
+"affiliation": "Chult • Książęta Kupieccy i Admirałowie",
+"color": "#10b981",
+"x": 36.5,
+"y": 83.2,
+"exports": \["Przyprawy i zioła", "Egzotyczne drewno", "Kość słoniowa"\],
+"imports": \["Proch dymny", "Stal i narzędzia", "Broń"\],
+"tolls": "Obowiązkowe paszporty morskie Dastak, monopole siedmiu Książąt Kupieckich oraz myto dla smoczego żółwia Aremaga.",
+"leverage": "Książęta Kupieccy tolerują obecność Fortu Beluarian tylko tak długo, jak Płomienna Pięść nie blokuje dostępu do zatoki.",
+"desc": "Bogate państwo-miasto u wrót dżungli Chultu. Handel tutejszymi przyprawami i rzadkim drewnem podlega ścisłym koncesjom Książąt Kupieckich.",
+"icon": ""
+},
+{
+"id": "hub-metropolia",
+"locId": "wedrujaca-metropolia",
+"dynamicTokenId": "wedrujaca-metropolia",
+"name": "Wędrująca Metropolia",
+"affiliation": "Morze Bez Śladu • Tkacze Mgieł",
+"color": "#c084fc",
+"x": 16.0,
+"y": 50.0,
+"exports": \["Kontrabanda z Laerakond", "Rzadkie artefakty", "Mapy tajnych prądów"\],
+"imports": \["Woda słodka i prowiant", "Proch dymny", "Złoto"\],
+"tolls": "Wstęp wyłącznie z pilotem Tkaczy Mgieł; opłata postojowa w słodkiej wodzie, prowiancie lub informacjach.",
+"leverage": "Metropolia przetrwa każdą wojnę, bo jej mapy prądów na Laerakond są bezcenne zarówno dla Lantanu, jak i dla przemytników.",
+"desc": "Mobilny Wielki Krąg spiętych łańcuchami dżonek. Pośredniczy w sekretnym handlu z Powróconym Abeirem i skupuje ładunki bez pochodzenia.",
+"icon": ""
+}
+\],
+"tradeRoutes": \[
+{
+"id": "route-galleons-north",
+"name": "Północny Szlak Złotych Galeonów",
+"tier": "bypass",
+"tierLabel": "Objazd oceaniczny",
+"type": "Konwój z Maztiki (Północny)",
+"color": "#f59e0b",
+"width": 3.4,
+"hubs": \["hub-lantan", "hub-snowdown", "hub-athkatla"\],
+"chokepoints": \["cp-lantan"\],
+"goods": "Złoto z Maztiki, srebro, drewno ze Snowdown, przyprawy",
+"controller": "Rada Pięciu (Amn) — ciężka eskorta wojenna",
+"risk": "Średnie / Wysokie (dłuższy rejs, sztormy i drakkary pod Snowdown)",
+"desc": "Bezpieczniejsza od piratów z Nelanther, lecz dłuższa trasa oceaniczna z południowego zachodu. Galeony z Maztiki mijają Lantan od zachodu, uzupełniają wodę i drewno na okupowanym Snowdown i wchodzą prosto do Athkatli.",
+"points": \[\[15, 790\], \[105, 735\], \[140, 625\], \[185, 470\], \[225, 405\], \[268, 352\], \[286, 294\], \[405, 272\], \[535, 275\]\]
+},
+{
+"id": "route-galleons-south",
+"name": "Południowy Szlak Złotych Galeonów",
+"tier": "backbone",
+"tierLabel": "Kręgosłup",
+"type": "Konwój z Maztiki (Południowy)",
+"color": "#f59e0b",
+"width": 4.4,
+"hubs": \["hub-lantan", "hub-athkatla"\],
+"chokepoints": \["cp-asavir", "cp-lantan"\],
+"goods": "Złoto z Maztiki, kamienie szlachetne, egzotyka, proch z Lantanu",
+"controller": "Rada Pięciu (Amn) vs. Wolni Piraci w Kanale Asavira",
+"risk": "Krytyczne (zasadzki w Wyścigu i Kanale Asavira; bliskość Cmentarzyska)",
+"desc": "Krótsza i szybsza droga powrotna z Maztiki prowadząca między Chult a Lantanem, a następnie prosto przez Wyścig i Kanał Asavira do Athkatli. Oszczędza tygodnie żeglugi, ale zmusza konwoje do przebijania się przez strefę Wolnych Piratów.",
+"points": \[\[15, 830\], \[135, 822\], \[238, 798\], \[282, 756\], \[302, 685\], \[346, 595\], \[382, 488\], \[392, 405\], \[468, 332\], \[535, 275\]\]
+},
+{
+"id": "route-north-coast",
+"name": "Północny Szlak Mieczy",
+"tier": "backbone",
+"tierLabel": "Kręgosłup",
+"type": "Kabotaż Wybrzeża",
+"color": "#38bdf8",
+"width": 3.6,
+"hubs": \["hub-baldur", "hub-athkatla"\],
+"chokepoints": \[\],
+"goods": "Stal, uzbrojenie, najemnicy, zboże, luksusy z Amnu",
+"controller": "Wrota Baldura & Amn",
+"risk": "Średnie / Wysokie (Szczyty Chmur zmuszają ciężki transport na morze — polują tu Wolni Piraci ze Skaug oraz najemnicy i wikingowie z Mintarn)",
+"desc": "Najbardziej ruchliwa i dochodowa arteria handlowa północy. Ponieważ przeprawa ciężkich wozów przez Szczyty Chmur jest droga i niebezpieczna, niemal cały masowy handel między Wrotami Baldura a Athkatlą płynie tędy morzem — wprost w zasięg piratów i łupieżców.",
+"points": \[\[495, 35\], \[452, 118\], \[450, 205\], \[488, 255\], \[535, 275\]\]
+},
+{
+"id": "route-mercenaries-shipyards",
+"name": "Szlak Najemników i Stoczni",
+"tier": "backbone",
+"tierLabel": "Kręgosłup",
+"type": "Szlak Najemny i Stoczniowy",
+"color": "#f97316",
+"width": 3.2,
+"hubs": \["hub-baldur", "hub-mintarn", "hub-athkatla"\],
+"chokepoints": \[\],
+"goods": "Najemnicy, szybkie okręty, żelazo, złoto na trybut dla Hoondarrha",
+"controller": "Mintarn (Tyran Tarlo) • Kontrakty z Wrotami Baldura i Amnem",
+"risk": "Umiarkowane (sztormy północnego Morza Mieczy i patrole kaperskie)",
+"desc": "Intensywnie uczęszczana arteria łącząca północne mocarstwa ze stoczniami Mintarn. Tędy płyną złoto i żelazo opłacające trybut dla czerwonego smoka Hoondarrha oraz nowo zwodowane okręty i oddziały najemne.",
+"points": \[\[495, 35\], \[412, 26\], \[306, 40\], \[344, 112\], \[408, 192\], \[472, 248\], \[535, 275\]\]
+},
+{
+"id": "route-moonshae-kingdoms",
+"name": "Szlak Królestw Moonshae",
+"tier": "bypass",
+"tierLabel": "Objazd regionalny",
+"type": "Szlak Archipelagu",
+"color": "#2dd4bf",
+"width": 2.8,
+"hubs": \["hub-callidyrr", "hub-mintarn"\],
+"chokepoints": \[\],
+"goods": "Drewno z Alaronu, broń, najemnicy, ciche listy kaperskie",
+"controller": "Wysokie Królestwo Moonshae & Mintarn",
+"risk": "Średnie (rajdy drakkarów Ludzi Północy i szpiedzy Amnu)",
+"desc": "Regionalny korytarz łączący stolicę Ffolk w Caer Callidyrr z neutralnym portem szarej strefy w Mintarn. Pozwala Moonshae sprowadzać broń i sojuszników bez przechodzenia przez wody kontrolowane przez Amn.",
+"points": \[\[242, 118\], \[278, 92\], \[296, 66\], \[306, 40\]\]
+},
+{
+"id": "route-central-coast",
+"name": "Szlak przez Kanał Asavira",
+"tier": "backbone",
+"tierLabel": "Kręgosłup",
+"type": "Kabotaż Wybrzeża",
+"color": "#38bdf8",
+"width": 3.8,
+"hubs": \["hub-athkatla", "hub-zazesspur"\],
+"chokepoints": \["cp-asavir"\],
+"goods": "Towary z Amnu, wina Tethyru, listy kaperskie, tkaniny",
+"controller": "Sporne (Skała Zakonu vs. Wolni Piraci)",
+"risk": "Krytyczne (wąskie gardło Kanału Asavira i Wyścigu)",
+"desc": "Najtańsza i najkrótsza trasa przybrzeżna między Amnem a Tethyrem, ale obłożona podwójnym ryzykiem: mytem Zakonu Rycerskiego z jednej strony i zasadzkami piratów ze Skaug z drugiej.",
+"points": \[\[535, 275\], \[472, 332\], \[392, 405\], \[382, 488\], \[458, 545\], \[512, 562\], \[555, 565\], \[598, 548\]\]
+},
+{
+"id": "route-nelanther-bypass",
+"name": "Objazd Zachodni (Otwarte Morze)",
+"tier": "bypass",
+"tierLabel": "Objazd strategiczny",
+"type": "Trasa Otwartomorska",
+"color": "#38bdf8",
+"width": 2.5,
+"hubs": \["hub-athkatla", "hub-zazesspur"\],
+"chokepoints": \[\],
+"goods": "Wysoko ubezpieczone ładunki, dyplomaci, kurierzy",
+"controller": "Wody niczyje (sporadyczne spotkania z Wędrującą Metropolią)",
+"risk": "Średnie (droższy fracht, +5–8 dni rejsu, sztormy otwartego morza)",
+"desc": "Długi objazd strategiczny na zachód od Wysp Nelanther, wybierany przez bogatych kupców chcących całkowicie ominąć blokady i piratów w Kanale Asavira.",
+"points": \[\[535, 275\], \[398, 305\], \[272, 355\], \[228, 445\], \[255, 558\], \[340, 645\], \[455, 672\], \[518, 622\], \[552, 574\], \[598, 548\]\]
+},
+{
+"id": "route-south-coast",
+"name": "Szlak Calimshański",
+"tier": "backbone",
+"tierLabel": "Kręgosłup",
+"type": "Kabotaż Wybrzeża",
+"color": "#38bdf8",
+"width": 3.6,
+"hubs": \["hub-zazesspur", "hub-memnon", "hub-calimport"\],
+"chokepoints": \[\],
+"goods": "Jedwabie, pachnidła, klejnoty, dywany, broń",
+"controller": "Tethyr & Gildia Kapitanów (Taifa)",
+"risk": "Średnie / Wysokie (korsarze z Memnon i skaliste wybrzeże Pustyni Calim)",
+"desc": "Główna przybrzeżna magistrala południa łącząca Zazesspur przez Czerwony Port w Memnon z metropolią Calimportu.",
+"points": \[\[598, 548\], \[542, 588\], \[552, 642\], \[605, 660\], \[516, 718\], \[520, 792\], \[588, 808\], \[645, 780\]\]
+},
+{
+"id": "route-shining-sea",
+"name": "Szlak Przypraw Lśniącego Morza",
+"tier": "backbone",
+"tierLabel": "Kręgosłup",
+"type": "Arteria Tropikalna",
+"color": "#10b981",
+"width": 3.8,
+"hubs": \["hub-nyanzaru", "hub-calimport"\],
+"chokepoints": \["cp-chult"\],
+"goods": "Przyprawy, rzadkie zioła, kość słoniowa, jedwabie, stal",
+"controller": "Książęta Kupieccy Chultu & Taifa z Calimportu",
+"risk": "Średnie (wymagane paszporty Dastak i danina dla Aremaga)",
+"desc": "Zyskowna arteria przez Lśniące Morze łącząca bogactwa Portu Nyanzaru z rynkami Calimportu. Każdy statek musi przejść przez podwójne wąskie gardło Zatoki Chultu.",
+"points": \[\[365, 832\], \[362, 765\], \[446, 766\], \[538, 818\], \[612, 812\], \[645, 780\]\]
+},
+{
+"id": "route-lantan-north",
+"name": "Północny Szlak Prochu",
+"tier": "backbone",
+"tierLabel": "Kręgosłup",
+"type": "Monopol Technologii",
+"color": "#fb923c",
+"width": 3.2,
+"hubs": \["hub-lantan", "hub-zazesspur"\],
+"chokepoints": \["cp-lantan"\],
+"goods": "Proch dymny, broń palna, lunety, mechanizmy Gonda",
+"controller": "Gnomy z Lantanu (licencjonowane konwoje)",
+"risk": "Wysokie (ładunek prochu jest celem każdej frakcji)",
+"desc": "Oficjalna trasa dostaw z Pływającego Targu na Redzie Sambaru w stronę Tethyru i dalej na północ. Objęta ścisłymi limitami eksportowymi Gonda.",
+"points": \[\[205, 695\], \[335, 690\], \[468, 668\], \[525, 616\], \[556, 576\], \[598, 548\]\]
+},
+{
+"id": "route-lantan-south",
+"name": "Południowy Szlak Prochu",
+"tier": "backbone",
+"tierLabel": "Kręgosłup",
+"type": "Monopol Technologii",
+"color": "#fb923c",
+"width": 3.0,
+"hubs": \["hub-lantan", "hub-nyanzaru"\],
+"chokepoints": \["cp-lantan", "cp-chult"\],
+"goods": "Proch dymny, działa okrętowe, rzadkie zioła i minerały",
+"controller": "Lantan & Admirałowie Antykolonialni",
+"risk": "Średnie (kontrole Dastak u wejścia do Zatoki Chultu)",
+"desc": "Strategiczna linia zaopatrzeniowa zapewniająca Admirałom z Portu Nyanzaru proch i działa, bez których nie utrzymaliby niezależności od flot z północy.",
+"points": \[\[205, 695\], \[276, 728\], \[338, 752\], \[362, 780\], \[365, 832\]\]
+},
+{
+"id": "route-partisan-smuggling",
+"name": "Przemyt Broni dla Partyzantów",
+"tier": "secret",
+"tierLabel": "Szlak tajny",
+"type": "Kontrabanda",
+"color": "#c084fc",
+"width": 2.6,
+"hubs": \["hub-lantan", "hub-skaug", "hub-snowdown"\],
+"chokepoints": \["cp-lantan"\],
+"goods": "Proch dymny, broń palna, sztylety i ładunki sabotażowe",
+"controller": "Przemytnicy ze Skaug, agenci Lantanu i druidzi ze Snowdown",
+"risk": "Krytyczne (blokada morska Amnu wokół Caer Westphal i kara śmierci za kontrabandę)",
+"desc": "Nocny szlak przemytniczy prowadzący z Redy Sambaru przez Skaug i cieśninę Złote Gardło do ukrytych zatoczek Snowdown. Dostarcza lokalnym druidom i partyzantom proch oraz broń do sabotażu amneńskich składów.",
+"points": \[\[205, 695\], \[228, 588\], \[262, 488\], \[303, 413\], \[274, 356\], \[286, 294\]\]
+},
+{
+"id": "route-pirate-fence",
+"name": "Kanał Przerzutowy Piratów",
+"tier": "secret",
+"tierLabel": "Szlak tajny",
+"type": "Kontrabanda",
+"color": "#c084fc",
+"width": 2.6,
+"hubs": \["hub-skaug", "hub-murann"\],
+"chokepoints": \["cp-asavir"\],
+"goods": "Zrabowane złoto, uszkodzone pryzy, broń, niewolnicy",
+"controller": "Wolni Piraci & Muranndin",
+"risk": "Wysokie (nocne przemykanie pod okiem Skały Zakonu)",
+"desc": "Tajna trasa nocna łącząca Skaug ze stoczniami w Murann. Pozwala piratom upłynniać łupy z pominięciem legalnych ceł i blokad.",
+"points": \[\[303, 413\], \[372, 376\], \[462, 370\], \[520, 384\], \[552, 398\]\]
+},
+{
+"id": "route-laerakond",
+"name": "Tajne Prądy Laerakond",
+"tier": "secret",
+"tierLabel": "Szlak tajny",
+"type": "Tajny Szlak Oceaniczny",
+"color": "#c084fc",
+"width": 2.8,
+"dynamicMetropolia": true,
+"hubs": \["hub-metropolia", "hub-lantan"\],
+"chokepoints": \["cp-lantan"\],
+"goods": "Artefakty z Powróconego Abeiru, zakazane mapy, rzadkie stopy",
+"controller": "Tkacze Mgieł & Nawigatorzy Lantanu",
+"risk": "Ekstremalne (same mapy tej trasy są warte więcej niż ładunek)",
+"desc": "Sekretny korytarz prądów oceanicznych znany tylko garstce nawigatorów z Lantanu i przemytników z Wędrującej Metropolii. Zdobycie mapy tego szlaku to skarb dla każdej frakcji.",
+"points": \[\[15, 610\], \[160, 500\], \[168, 615\], \[205, 695\]\]
+}
+\],
+"tradeChokepoints": \[
+{
+"id": "cp-asavir",
+"name": "Kanał Asavira i Wyścig",
+"kind": "Wąskie Gardło • Sporne",
+"shortLabel": "Kanał Asavira",
+"x": 38.8,
+"y": 44.8,
+"r": 44,
+"color": "#ef4444",
+"controller": "Skała Zakonu (wschód) vs. Wolni Piraci ze Skaug (zachód)",
+"tolls": "Zbrojne myto Zakonu Rycerskiego lub haracz piracki i zasadzki fałszywych latarni.",
+"disruption": "Zablokowanie cieśniny odcina Południowy Szlak Złotych Galeonów i kabotaż — statki muszą płynąć Objazdem Zachodnim (+5–8 dni rejsu), co winduje ceny towarów w Athkatli i Zazesspur.",
+"desc": "Najbardziej sporny przesmyk Morza Mieczy. Kto kontroluje Kanał Asavira i Wyścig, trzyma rękę na pulsie całego handlu północ–południe.",
+"routes": \["route-galleons-south", "route-central-coast", "route-pirate-fence"\]
+},
+{
+"id": "cp-chult",
+"name": "Wejście do Zatoki Chultu",
+"kind": "Wąskie Gardło • Podwójne",
+"shortLabel": "Zatoka Chultu",
+"x": 35.8,
+"y": 77.4,
+"r": 36,
+"color": "#10b981",
+"controller": "Smoczy Żółw Aremag + Admirałowie z Fortecy Kła",
+"tolls": "Obowiązkowa danina w złocie wrzucana do wody dla Aremaga oraz paszporty morskie Dastak.",
+"disruption": "Odmowa haraczu kończy się zatopieniem przez Aremaga; statki bez Dastaku są przejmowane przez szybką flotę z Fortecy Kła.",
+"desc": "Podwójna bariera naturalno-polityczna strzegąca jedynego bezpiecznego podejścia do Portu Nyanzaru i bogactw dżungli Chultu.",
+"routes": \["route-shining-sea", "route-lantan-south"\]
+},
+{
+"id": "cp-lantan",
+"name": "Reda Sambaru (Lantan)",
+"kind": "Wąskie Gardło • Monopolowe",
+"shortLabel": "Monopol Lantanu",
+"x": 24.8,
+"y": 63.5,
+"r": 36,
+"shapePoints": "136,592 228,582 272,685 254,786 158,780 132,672",
+"color": "#fb923c",
+"controller": "Gnomy z Lantanu (Wyznawcy Gonda)",
+"tolls": "Zakaz schodzenia na ląd; handel wyłącznie na barkach za glejtem Gonda i ścisłe kontyngenty prochu dymnego.",
+"disruption": "Embargo Lantanu natychmiast wywołuje kryzys zbrojeniowy na całym Morzu Mieczy i sprawia, że ceny prochu na czarnym rynku rosną kilkukrotnie.",
+"desc": "Jedyny punkt zaopatrzenia regionu w proch dymny, broń palną i precyzyjną optykę — a zarazem jedyna legalna brama do sekretów Powróconego Abeiru.",
+"routes": \["route-lantan-north", "route-lantan-south", "route-laerakond", "route-galleons-north", "route-galleons-south", "route-partisan-smuggling"\]
+}
+\]
+}
