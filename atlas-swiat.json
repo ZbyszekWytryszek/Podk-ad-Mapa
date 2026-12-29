@@ -1,0 +1,227 @@
+{
+  "type": "atlas-world-data",
+  "version": 2,
+  "updatedAt": "2026-12-29T14:00:00.000Z",
+  "meta": {
+    "title": "Atlas Morza Mieczy",
+    "defaultMapFile": "Mapa_geografizna_SEA_DND_V2_upscaled.jpg",
+    "mapHeightNM": 1250
+  },
+  "geoLabels": [
+    { "id": "lbl-moonshae", "tier": 1, "style": "land", "x": 18.8, "y": 18.2, "html": "WYSPY<br>MOONSHAE" },
+    { "id": "lbl-swordsea", "tier": 1, "style": "sea", "x": 38.8, "y": 23.0, "html": "MORZE MIECZY" },
+    { "id": "lbl-amn", "tier": 1, "style": "land", "x": 68.5, "y": 27.2, "html": "AMN" },
+    { "id": "lbl-nelanther", "tier": 1, "style": "land", "x": 30.8, "y": 46.8, "html": "WYSPY<br>NELANTHER" },
+    { "id": "lbl-tethyr", "tier": 1, "style": "land", "x": 73.5, "y": 55.2, "html": "TETHYR" },
+    { "id": "lbl-lantan", "tier": 1, "style": "land", "x": 19.2, "y": 67.2, "html": "LANTAN" },
+    { "id": "lbl-calimshan", "tier": 1, "style": "land", "x": 74.2, "y": 75.5, "html": "CALIMSHAN" },
+    { "id": "lbl-trackless", "tier": 1, "style": "sea", "x": 8.8, "y": 71.5, "html": "MORZE<br>BEZ ŚLADU" },
+    { "id": "lbl-shiningsea", "tier": 1, "style": "sea", "x": 54.5, "y": 86.2, "html": "LŚNIĄCE MORZE" },
+    { "id": "lbl-chult", "tier": 1, "style": "land", "x": 33.8, "y": 92.2, "html": "CHULT" },
+    { "id": "lbl-velen", "tier": 2, "style": "land", "x": 45.6, "y": 42.8, "html": "Półwysep Velen" },
+    { "id": "lbl-goldthroat", "tier": 2, "style": "sea", "x": 24.6, "y": 36.2, "rot": -32, "html": "Złote Gardło" },
+    { "id": "lbl-asavir", "tier": 2, "style": "sea", "x": 38.8, "y": 43.2, "rot": -42, "html": "Kanał Asavira" },
+    { "id": "lbl-race", "tier": 2, "style": "sea", "x": 42.2, "y": 48.6, "rot": -20, "html": "Wyścig" },
+    { "id": "lbl-cloudpeaks", "tier": 2, "style": "mountain", "x": 62.2, "y": 20.2, "html": "Szczyty Chmur" },
+    { "id": "lbl-wealdath", "tier": 2, "style": "forest", "x": 71.5, "y": 46.5, "html": "Wealdath" },
+    { "id": "lbl-calimdes", "tier": 2, "style": "desert", "x": 59.4, "y": 73.8, "html": "Pustynia Calim" },
+    { "id": "lbl-marching", "tier": 2, "style": "mountain", "x": 75.8, "y": 68.4, "html": "Maszerujące Góry" },
+    { "id": "lbl-chultjung", "tier": 2, "style": "forest", "x": 33.5, "y": 88.0, "html": "Dżungle Chultu" },
+    { "id": "lbl-cloakwood", "tier": 3, "style": "forest", "x": 50.2, "y": 12.2, "html": "Las Płaszczy" },
+    { "id": "lbl-sharpteeth", "tier": 3, "style": "forest", "x": 61.5, "y": 11.4, "html": "Las Ostrych Kłów" },
+    { "id": "lbl-smallteeth", "tier": 3, "style": "mountain", "x": 61.2, "y": 34.4, "html": "Małe Kły" },
+    { "id": "lbl-firedrake", "tier": 3, "style": "sea", "x": 52.8, "y": 46.8, "rot": -6, "html": "Zatoka<br>Ognistego Smoka" },
+    { "id": "lbl-starspire", "tier": 3, "style": "mountain", "x": 56.5, "y": 51.6, "html": "Góry Gwiezdnej Iglicy" },
+    { "id": "lbl-forestmir", "tier": 3, "style": "forest", "x": 80.5, "y": 63.0, "html": "Las Mir" },
+    { "id": "lbl-mistcliffs", "tier": 3, "style": "mountain", "x": 24.8, "y": 87.8, "html": "Mgliste Klify" }
+  ],
+  "locations": [
+    {
+      "id": "wrota-baldura",
+      "name": "Wrota Baldura",
+      "category": "stolice",
+      "x": 49.5,
+      "y": 3.5,
+      "region": "Wybrzeże Mieczy",
+      "faction": "Rada Czterech / Płomienna Pięść / Gildia",
+      "visibility": "public",
+      "desc": "Potężna metropolia kupiecka u ujścia rzeki Chionthar i główny rywal handlowy Amnu. Oficjalnie miasto tępi piratów, lecz w Dolnym Mieście rządzi syndykat Gildii (Dziewięciopalcej Keene), który po cichu upłynnia łupy zrabowane statkom z południa. Tutejsza Płomienna Pięść utrzymuje odległą kolonię w Forcie Beluarian na Chulcie.",
+      "features": [
+        "Gildia (Dziewięciopalca Keene) kontroluje doki Dolnego Miasta i czarny rynek łupów z Amnu",
+        "Płomienna Pięść stanowi straż i marynarkę miasta oraz garnizon Fortu Beluarian (konflikt z Admirałami Antykolonialnymi)",
+        "Główny port wypadowy dla ekspedycji na południe i arena wojny szpiegów o rozkłady Złotych Galeonów"
+      ]
+    },
+    {
+      "id": "zatoka-plaszczow",
+      "name": "Zatoka Płaszczów",
+      "category": "przeklete",
+      "x": 46.8,
+      "y": 10.6,
+      "region": "Wybrzeże Mieczy (Las Płaszczy)",
+      "faction": "Druidzi Cienia / Przemytnicy",
+      "visibility": "public",
+      "desc": "Ukryta, skalista przystań przemytników w miejscu, gdzie mroczny Las Płaszczy schodzi aż do samego morza. Zwykłe statki handlowe omijają to wybrzeże z powodu wywern, gigantycznych pająków i wrogich obcym Druidów Cienia.",
+      "features": [
+        "Wymarzona kryjówka do przerzutu prochu dymnego z Lantanu i ukrycia się przed pościgiem floty Amnu",
+        "Punkt przerzutowy dla zbiegłych magów z Athkatli ściganych przez Zakapturzonych Czarodziejów",
+        "Śmiertelne zagrożenie ze strony Druidów Cienia, wywern i gigantycznych pająków w głębi lasu"
+      ]
+    },
+    {
+      "id": "candlekeep",
+      "name": "Candlekeep",
+      "category": "miasta",
+      "isMajor": true,
+      "x": 48.0,
+      "y": 15.5,
+      "region": "Wybrzeże Mieczy",
+      "faction": "Zakon Mnichów (Avowed)",
+      "visibility": "public",
+      "desc": "Potężna twierdza-biblioteka na klifie nad Morzem Mieczy, mieszcząca największy zbiór wiedzy w Faerûnie. Bilet wstępu stanowi dar w postaci rzadkiej księgi, zwoju lub mapy, której biblioteka jeszcze nie posiada, a magia obronna cytadeli natychmiast pacyfikuje wszelką przemoc i kradzieże.",
+      "features": [
+        "Starożytne mapy prądów morskich do Maztiki i bezbożnego Laerakond",
+        "Jedyne zachowane zapiski o tajemniczych Morskich Wieżach na Wyspach Nelanther",
+        "Wiedza o tym, jak zdjąć klątwę z Przeklętych Załóg lub pokonać Kraba-Galeon"
+      ]
+    },
+    {
+      "id": "athkatla",
+      "name": "Athkatla",
+      "category": "stolice",
+      "x": 53.5,
+      "y": 27.5,
+      "region": "Amn",
+      "faction": "Rada Pięciu / Zakapturzeni Czarodzieje / Złodzieje Cienia",
+      "visibility": "public",
+      "desc": "Miasto Monet i serce kupieckiego imperium Amnu. Do Dzielnicy Portowej — gęstej od szpiegów, łapówek i agentów Złodziei Cienia — spływają Złote Galeony z Maztiki oraz konwoje z drewnem ze Snowdown. Zakapturzeni Czarodzieje bezwzględnie ścigają nielegalną magię, zsyłając złapanych magów do więzienia Czarowięzy (Spellhold) na Brynnlaw.",
+      "features": [
+        "Cel Północnego i Południowego Szlaku Złotych Galeonów z Maztiki",
+        "Zakapturzeni Czarodzieje egzekwują zakaz magii — złapani trafiają do Czarowięzów (Spellhold) na Brynnlaw",
+        "Złodzieje Cienia (Shadow Thieves) kontrolują przemyt, skrytobójców i wojnę wywiadów w dokach"
+      ]
+    },
+    {
+      "id": "snowdown",
+      "name": "Caer Westphal (Snowdown)",
+      "category": "miasta",
+      "isMajor": false,
+      "x": 28.0,
+      "y": 29.5,
+      "region": "Wyspy Moonshae",
+      "faction": "Amn (Gubernator Lady Erliza Daressin)",
+      "visibility": "public",
+      "desc": "Ufortyfikowana kwatera główna amneńskiej okupacji na południu archipelagu. W dokach stoją ciężkie okręty wojenne, a na statki ładuje się wycinane masowo prastare drewno okrętowe oraz srebro.",
+      "features": [
+        "Główny przystanek naprawczy dla Złotych Galeonów z Maztiki",
+        "Wojna partyzancka lokalnych druidów przeciwko garnizonowi Amnu",
+        "Cel misji sabotażowych i przemytu broni (np. z Lantanu)"
+      ]
+    },
+    {
+      "id": "caer-callidyrr",
+      "name": "Caer Callidyrr (Alaron)",
+      "category": "stolice",
+      "x": 24.6,
+      "y": 19.2,
+      "region": "Wyspy Moonshae",
+      "faction": "Wysokie Królestwo Moonshae (Król Derid Kendrick)",
+      "visibility": "public",
+      "desc": "Największe i najbardziej cywilizowane miasto archipelagu — potężny kamienny zamek nad zatoką i duży port handlowy rdzennych Ffolk. Zachód wyspy zajmuje dziki, pełen olbrzymów las Dernall.",
+      "features": [
+        "Siedziba Wysokiego Króla Derida Kendricka",
+        "Po cichu wydaje listy kaperskie na amneńskie konwoje z drewnem",
+        "Świątynie Valkura, Waukeen i Torma oraz kult Matki Ziemi"
+      ]
+    },
+    {
+      "id": "karador",
+      "name": "Karador (Gwynneth)",
+      "category": "stolice",
+      "x": 18.6,
+      "y": 25.2,
+      "region": "Wyspy Moonshae (Sarifal)",
+      "faction": "Królestwo Sarifal (Wysoka Pani Ordalf)",
+      "visibility": "public",
+      "desc": "Zbudowane z kryształu i białego kamienia miasto elfów z Baśniowej Dziczy (LeShay i Eladrinów), spowite nienaturalną, gęstą mgłą.",
+      "features": [
+        "Idealne miejsce do zgubienia pościgu floty Amnu lub Zakonu",
+        "Ryzyko anomalii czasowych i baśniowych długów",
+        "Ochrona świętych Księżycowych Studni (Moonwells)"
+      ]
+    },
+    {
+      "id": "mintarn",
+      "name": "Mintarn",
+      "category": "miasta",
+      "isMajor": true,
+      "x": 32.5,
+      "y": 21.0,
+      "region": "Morze Mieczy (Brama na Moonshae)",
+      "faction": "Tyran Tarlo & Czerwony Smok Hoondarrh",
+      "visibility": "public",
+      "desc": "Niezależna wyspa-państwo na wschód od Moonshae i najlepszy północny port szarej strefy. Wyspa płaci gigantyczny trybut w złocie prastaremu czerwonemu smokowi Hoondarrhowi w zamian za ochronę przed wrogimi flotami.",
+      "features": [
+        "Budowa doskonałych, szybkich okrętów i eksport najemników",
+        "Nikt nie pyta o banderę, dopóki płacisz w złocie",
+        "Idealne miejsce do rekrutacji abordażystów i napraw z dala od Amnu"
+      ]
+    },
+    {
+      "id": "rogarsheim",
+      "name": "Rogarsheim (Norland)",
+      "category": "miasta",
+      "isMajor": true,
+      "x": 14.6,
+      "y": 12.5,
+      "region": "Wyspy Moonshae",
+      "faction": "Ludzie Północy (Jarlowie)",
+      "visibility": "public",
+      "desc": "Surowy, drewniany port wikingów pełen długich hal biesiadnych, kuźni oraz stoczni budujących szybkie drakkary.",
+      "features": [
+        "Główna baza wypadowa łupieżców Ludzi Północy",
+        "Możliwość wynajęcia berserkerów jako piechoty morskiej (po zdobyciu szacunku jarlów)",
+        "Kult Tempusa, Auril i Talosa"
+      ]
+    },
+    {
+      "id": "caer-moray",
+      "name": "Caer Moray (Moray)",
+      "category": "wioski",
+      "x": 13.4,
+      "y": 20.2,
+      "region": "Wyspy Moonshae",
+      "faction": "Klan Czarnej Krwi / Dzika Przystań",
+      "visibility": "public",
+      "desc": "Błotnisty, surowy port na dzikiej wyspie opanowanej przez bestie i wilkołaki z Klanu Czarnej Krwi.",
+      "features": [
+        "Dzika kryjówka dla ściganych załóg pirackich",
+        "Ciągłe zagrożenie ze strony wilkołaków z głębi wyspy",
+        "Brak patroli Amnu i Zakonu Rycerskiego"
+      ]
+    },
+    {
+      "id": "wyspa-oman",
+      "name": "Wyspa Oman",
+      "category": "przeklete",
+      "x": 19.0,
+      "y": 17.8,
+      "region": "Wyspy Moonshae",
+      "faction": "Fomorianie, Olbrzymy i Potwory z Podmroku",
+      "visibility": "public",
+      "desc": "Dawna baza wikingów, obecnie całkowicie opanowana przez fomorów, olbrzymy oraz potwory wyłaniające się z Podmroku.",
+      "features": [
+        "Omijana szerokim łukiem przez wszystkich marynarzy",
+        "Ruiny dawnych twierdz pełne zapomnianych skarbów",
+        "Przejścia prowadzące w głąb Podmroku"
+      ]
+    },
+    {
+      "id": "brynnlaw",
+      "name": "Brynnlaw",
+      "category": "miasta",
+      "isMajor": false,
+      "x": 34.5,
+      "y": 31.8,
+      "region": "Morze Mieczy",
+      "faction": "Niezależny Port Piratów
